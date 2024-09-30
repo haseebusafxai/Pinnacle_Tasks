@@ -6,6 +6,8 @@ import numpy as np
 import pickle
 import plotly.graph_objects as go
 
+import utils.transport
+import utils.session
 # Step 1: Load the pre-trained models and scaler
 @st.cache_resource
 def load_models():
